@@ -107,6 +107,3 @@ Open `http://localhost:5173`.
 - Never commit `.env`. It is listed in `.gitignore`.
 - `notes_db/` (the vector store) is rebuilt by running `python ingest.py`.
 
-## Credits
-
-Built following the "Build Your Own AI App" workshop guide, then extended with upload, clear chat, notes counter and dark mode.
